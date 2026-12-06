@@ -1,0 +1,24 @@
+{
+  "model": "DeepSeek",
+  "version": "не отображается в интерфейсе",
+  "date": "2026-12-06",
+  "search_mode": "внешний поиск не использовался",
+  "chat_mode": "отдельный новый чат для каждого запроса",
+  "prompts": [
+    "P0",
+    "P1"
+  ],
+  "runs": [
+    {
+      "prompt": "P0",
+      "response_file": "answers/deepseek/P0/response.txt",
+      "edited": false
+    },
+    {
+      "prompt": "P1",
+      "response_file": "answers/deepseek/P1/response.txt",
+      "edited": false
+    }
+  ],
+  "notes": "Полные ответы сохранены до ручной правки. Скриншоты интерфейса не прилагаются, поскольку ответы сохранены в текстовом виде; исходные формулировки модели в журналах не изменялись."
+}
