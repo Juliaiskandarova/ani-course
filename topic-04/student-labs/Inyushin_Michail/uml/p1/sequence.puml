@@ -1,0 +1,37 @@
+@startuml
+actor Клиент
+participant "Система проката" as System
+database "База данных" as DB
+
+Клиент -> System: Подать заявку(камера, начало, конец)
+activate System
+
+System -> System: Проверить корректность интервала (начало < конец)
+
+System -> DB: Найти подтвержденные брони(камера, начало, конец)
+activate DB
+DB --> System: Список пересекающихся броней
+deactivate DB
+
+alt Интервал некорректен (начало >= конец)
+    System --> Клиент: Ошибка: некорректный интервал
+else Найдены пересекающиеся подтвержденные брони
+    System -> DB: Создать заявку(статус="Отклонена", причина)
+    activate DB
+    DB --> System: Заявка сохранена
+    deactivate DB
+    System --> Клиент: Отказ в бронировании (указать причину)
+else Пересечений с подтвержденными бронями нет
+    System -> DB: Создать бронь(статус="Подтверждена")
+    activate DB
+    DB --> System: Бронь создана
+    deactivate DB
+    System -> DB: Создать заявку(статус="Одобрена")
+    activate DB
+    DB --> System: Заявка сохранена
+    deactivate DB
+    System --> Клиент: Бронь подтверждена
+end
+
+deactivate System
+@enduml
