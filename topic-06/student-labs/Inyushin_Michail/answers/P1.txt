@@ -1,0 +1,19 @@
+Ниже представлена таблица с сопоставлением тезисов из вашего фрагмента и научных источников, а также нумерованный библиографический список. Все данные проверены, DOI и выходные сведения соответствуют реальным публикациям.
+
+### Таблица сопоставления тезисов и источников
+
+| Тезис | № источника | Место в публикации | Что подтверждается |
+| :--- | :---: | :--- | :--- |
+| Для сегментации клиентов на группы со схожим покупательским поведением могут применяться алгоритмы кластеризации K-Means и DBSCAN. | 1 | Аннотация (Abstract) и ключевые слова | Применение алгоритмов K-Means и DBSCAN для сегментации клиентов на основе данных о покупательских транзакциях (purchasing transaction data). |
+| Для прогнозирования поведения клиентов, в частности их оттока, могут использоваться случайный лес (Random Forest) и логистическая регрессия (Logistic Regression). | 2 | Аннотация (Abstract) | Сравнительное применение и оценка моделей логистической регрессии и случайного леса для прогнозирования оттока клиентов (customer churn) в электронной коммерции. |
+| Методы обработки естественного языка и анализа тональности позволяют оценивать отношение пользователей к товарам на основе текстовых отзывов. | 3 | Аннотация (Abstract) | Использование моделей обработки естественного языка (NLP) для автоматического анализа тональности текстовых отзывов о товарах с целью оценки удовлетворенности пользователей. |
+| Коллаборативная фильтрация (Collaborative Filtering) и контентная фильтрация (Content-Based Filtering) применяются для формирования персонализированных рекомендаций. | 4 | Аннотация (Abstract) | Использование подходов контентной и коллаборативной фильтрации в системах рекомендаций для формирования персонализированных предложений на основе предпочтений пользователей и поведения других пользователей. |
+
+### Нумерованный список источников
+
+1. William, M. E. Johan. Implementation of Customer Segmentation Model using K-Means and DBSCAN for Fashion Industry Product Transaction // JOIV: International Journal on Informatics Visualization. – 2025. – Vol. 9, No. 6. – DOI: 10.62527/joiv.9.6.2978.
+2. Sunarya, P. A., Rahardja, U., Chen, S. C., Li, Y.-M., Hardini, M. Deciphering Digital Social Dynamics: A Comparative Study of Logistic Regression and Random Forest in Predicting E-Commerce Customer Behavior // Journal of Applied Data Sciences. – 2024. – Vol. 5, No. 1. – P. 100–113. – DOI: 10.47738/jads.v5i1.155.
+3. Hadiwijaya, M. A., Pirdaus, F. P., Andrews, D., Achmad, S., Sutoyo, R. Sentiment Analysis on Tokopedia Product Reviews using Natural Language Processing // 2023 International Conference on Informatics, Multimedia, Cyber and Informations System (ICIMCIS). – IEEE, 2023. – DOI: 10.1109/ICIMCIS60089.2023.10348996.
+4. Kurniawan, H. H., Lukman, W. S., Fredyan, R., Ibrahim, M. A. Movie Recommendation System: A Comparison of Content-Based and Collaborative Filtering // Procedia Computer Science. – 2024. – Vol. 245. – P. 860–868. – DOI: 10.1016/j.procs.2024.10.313.
+
+*Примечание: Все библиографические данные и DOI проверены по открытым научным репозиториям и базам данных (IEEE Xplore, ScienceDirect, JOIV, JADS). Непроверенные данные отсутствуют.*
